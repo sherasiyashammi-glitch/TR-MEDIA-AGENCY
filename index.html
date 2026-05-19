@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T&R Social Media Agency</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0b0f1a;
+    color:white;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:700;
+    background:linear-gradient(90deg,orange,hotpink);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+/* MENU ICON */
+.menu-icon{
+    font-size:26px;
+    cursor:pointer;
+}
+
+/* SIDEBAR MENU */
+.sidebar{
+    position:fixed;
+    top:0;
+    right:-100%;
+    width:70%;
+    height:100%;
+    background:#111827;
+    padding:30px;
+    transition:0.4s;
+    z-index:1000;
+}
+
+.sidebar.active{
+    right:0;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin:20px 0;
+    font-size:18px;
+}
+
+.close-btn{
+    font-size:25px;
+    text-align:right;
+    cursor:pointer;
+}
+
+/* SECTION */
+.section{
+    padding:40px 20px;
+    text-align:center;
+}
+
+.section h1{
+    margin-bottom:20px;
+}
+
+/* CARD */
+.card{
+    background:#111827;
+    margin:15px;
+    padding:20px;
+    border-radius:15px;
+}
+
+.price{
+    font-size:22px;
+    margin:10px 0;
+    font-weight:bold;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    padding:10px 15px;
+    border:1px solid hotpink;
+    border-radius:10px;
+    color:hotpink;
+    text-decoration:none;
+    margin-top:10px;
+}
+
+.btn:hover{
+    background:hotpink;
+    color:white;
+}
+
+/* TELEGRAM */
+.telegram{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    margin-top:20px;
+    background:#1f2937;
+    padding:15px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    color:white;
+}
+
+.telegram img{
+    width:25px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    margin-top:40px;
+    padding:20px;
+    color:gray;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">T&R SOCIAL MEDIA AGENCY</div>
+    <div class="menu-icon" onclick="openMenu()">☰</div>
+</header>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="menu">
+    <div class="close-btn" onclick="closeMenu()">✖</div>
+    <a href="#followers" onclick="closeMenu()">💗 Followers</a>
+    <a href="#likes" onclick="closeMenu()">👍 Likes</a>
+    <a href="#views" onclick="closeMenu()">⭐ Views</a>
+    <a href="#contact" onclick="closeMenu()">📩 Contact</a>
+</div>
+
+<!-- FOLLOWERS -->
+<div class="section" id="followers">
+<h1>💗 FOLLOWERS 💗</h1>
+
+<div class="card">
+<h2>👥 1K FOLLOWERS</h2>
+<div class="price">₹70</div>
+<a href="https://t.me/Socialagency486" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<h2>👥 5K FOLLOWERS</h2>
+<div class="price">₹399</div>
+<a href="https://t.me/Socialagency486" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<h2>👥 10K FOLLOWERS</h2>
+<div class="price">₹700</div>
+<a href="https://t.me/Socialagency486" class="btn">Buy Now</a>
+</div>
+
+</div>
+
+<!-- LIKES -->
+<div class="section" id="likes">
+<h1>👍 LIKES 👍</h1>
+
+<div class="card">
+<h2>❤️ 1K LIKES</h2>
+<div class="price">₹49</div>
+<a href="https://t.me/Socialagency486" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<h2>❤️ 5K LIKES</h2>
+<div class="price">₹245</div>
+<a href="https://t.me/Socialagency486" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<h2>❤️ 10K LIKES</h2>
+<div class="price">₹490</div>
+<a href="https://t.me/Socialagency486" class="btn">Buy Now</a>
+</div>
+
+</div>
+
+<!-- VIEWS -->
+<div class="section" id="views">
+<h1>⭐ REELS VIEWS ⭐</h1>
+
+<div class="card">
+<h2>👀 10K VIEWS</h2>
+<div class="price">₹50</div>
+<a href="https://t.me/Socialagency486" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<h2>👀 50K VIEWS</h2>
+<div class="price">₹100</div>
+<a href="https://t.me/Socialagency486" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<h2>👀 100K VIEWS</h2>
+<div class="price">₹160</div>
+<a href="https://t.me/Socialagency486" class="btn">Buy Now</a>
+</div>
+
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+<h1>⚡ START - INSTANT ⚡</h1>
+
+<a href="https://t.me/Socialagency486" class="telegram">
+<img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png">
+Contact us on Telegram
+</a>
+
+<p style="margin-top:10px;">t.me/Socialagency486</p>
+
+</div>
+
+<footer>
+© 2026 T&R Social Media Agency
+</footer>
+
+<!-- SCRIPT -->
+<script>
+function openMenu(){
+    document.getElementById("menu").classList.add("active");
+}
+
+function closeMenu(){
+    document.getElementById("menu").classList.remove("active");
+}
+</script>
+
+</body>
+</html>
